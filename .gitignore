@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+__pycache__/
+
+# IDE and OS files
+.vscode/
+.DS_Store
+
+# Data files
+# This is the most important part. It tells Git to ignore
+# the entire 'data' folder, so your large XML and zip files
+# will not be uploaded to GitHub.
+data/
+
+# Log files (optional, but good practice)
+logs/
+*.log
